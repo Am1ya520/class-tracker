@@ -1,0 +1,9 @@
+# 本地学生名单与完成状态 —— 只在你自己电脑上保存，不要提交
+students_data.json
+
+# 系统 / 编辑器杂项
+desktop.ini
+Thumbs.db
+*.log
+.vscode/
+.idea/
